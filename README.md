@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://rohpandita.github.io"><img src="https://img.shields.io/badge/Portfolio-rohpandita.github.io-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/rohit-pandita/"><img src="https://img.shields.io/badge/LinkedIn-rohit--pandita-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/rohpandita/"><img src="https://img.shields.io/badge/LinkedIn-rohpandita-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:rohpandita@gmail.com"><img src="https://img.shields.io/badge/Email-rohpandita%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -94,5 +94,5 @@ I'm a **Full Stack & Software Engineer** with 2+ years of experience building en
 I'm actively looking for **Software Engineering** and **Full Stack Developer** roles. Reach out for opportunities, technical discussions or collaborations!
 
 - 🌐 [rohpandita.github.io](https://rohpandita.github.io)
-- 💼 [linkedin.com/in/rohit-pandita](https://www.linkedin.com/in/rohit-pandita/)
+- 💼 [linkedin.com/in/rohpandita](https://www.linkedin.com/in/rohpandita/)
 - 📧 [rohpandita@gmail.com](mailto:rohpandita@gmail.com)
